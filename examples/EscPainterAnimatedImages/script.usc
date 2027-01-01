@@ -3,7 +3,7 @@ DrawFourierCircles(w)
 	w.Begin();
 	pt = Point(0, 0);
 	for(i = 0; i < 4; i++) {
-		n = i * 2 + 1;
+		n = i * 2 - 1;
 		r = 75 * (4 / (n * :M_PI));
 		w.Move(pt);
 		w.Circle(pt, r);
